@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "status": "completed",
+    "content": "读取云服务参考文档（database.md, authentication.md, edge-functions.md）",
+    "priority": "high"
+  },
+  {
+    "id": "2",
+    "status": "completed",
+    "content": "初始化 Meoo Cloud 服务",
+    "priority": "high"
+  },
+  {
+    "id": "3",
+    "status": "completed",
+    "content": "设计并创建数据库表结构（users, posts, comments, likes）",
+    "priority": "high"
+  },
+  {
+    "id": "4",
+    "status": "completed",
+    "content": "部署 AI 侧写 Edge Function",
+    "priority": "high"
+  },
+  {
+    "id": "5",
+    "status": "completed",
+    "content": "实现认证系统（登录/注册/管理员逻辑）",
+    "priority": "high"
+  },
+  {
+    "id": "6",
+    "status": "completed",
+    "content": "实现核心侧写任务页面（输入+AI报告+分享）",
+    "priority": "high"
+  },
+  {
+    "id": "7",
+    "status": "completed",
+    "content": "实现社区 Feed 页面（帖子列表+点赞+评论）",
+    "priority": "high"
+  },
+  {
+    "id": "8",
+    "status": "completed",
+    "content": "实现游戏化系统（EXP+段位+头像装饰）",
+    "priority": "medium"
+  },
+  {
+    "id": "9",
+    "status": "completed",
+    "content": "实现管理员 Dashboard",
+    "priority": "medium"
+  },
+  {
+    "id": "10",
+    "status": "completed",
+    "content": "UI/UX 打磨（暗色主题+赛博侦探风格）",
+    "priority": "medium"
+  },
+  {
+    "id": "11",
+    "status": "completed",
+    "content": "验证构建和运行",
+    "priority": "high"
+  }
+]
